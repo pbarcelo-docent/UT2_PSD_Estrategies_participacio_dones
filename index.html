@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Missió participació — PSD UT2</title>
+<style>
+:root{--ink:#202638;--muted:#667085;--paper:#f7f5f1;--card:#fff;--plum:#713b67;--plum2:#92517f;--teal:#176b68;--gold:#e5b85c;--line:#e6e1e8;--soft:#f1eaf1;--good:#e6f4ed;--bad:#fff0ec}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 system-ui,-apple-system,Segoe UI,sans-serif}
+header{background:linear-gradient(125deg,#33283e,#713b67 58%,#176b68);color:white;padding:46px 22px 38px}
+.hero,.wrap{max-width:980px;margin:auto}.eyebrow{text-transform:uppercase;letter-spacing:.16em;font-size:.75rem;font-weight:800;opacity:.82}
+h1{font-size:clamp(2rem,5vw,3.5rem);line-height:1.04;margin:12px 0}.lead{max-width:720px;font-size:1.08rem;color:#f5edf4}
+.meta{display:flex;flex-wrap:wrap;gap:9px;margin-top:22px}.pill{border:1px solid #ffffff55;border-radius:99px;padding:5px 12px;font-size:.83rem}
+.wrap{padding:24px 18px 70px}.panel,.mission,.final,.reflection{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:23px;margin:18px 0;box-shadow:0 7px 22px #33283e0a}
+.panel h2,.mission h2,.final h2,.reflection h2{margin:0 0 8px;line-height:1.2}.muted{color:var(--muted)}
+.progressrow{display:flex;justify-content:space-between;gap:12px;align-items:center;margin:15px 0 8px;font-size:.9rem;font-weight:700}
+.track{height:10px;background:#eee8ef;border-radius:99px;overflow:hidden}.bar{height:100%;width:0;background:linear-gradient(90deg,var(--plum),var(--teal));transition:width .3s}
+.mission{position:relative}.mission-head{display:flex;gap:14px;align-items:flex-start}.num{flex:0 0 42px;height:42px;border-radius:13px;background:var(--soft);color:var(--plum);display:grid;place-items:center;font-weight:900}
+.tag{font-size:.75rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--teal)}
+.case{background:#f7f4f8;border-left:4px solid var(--plum2);padding:13px 16px;border-radius:0 12px 12px 0;margin:18px 0}
+.question{padding:16px 0;border-top:1px solid var(--line)}.question:first-of-type{border-top:0}
+.question p{font-weight:750;margin:0 0 10px}.options{display:grid;gap:8px}
+.option{display:flex;gap:10px;align-items:flex-start;border:1px solid var(--line);border-radius:12px;padding:10px 12px;cursor:pointer;background:#fff}
+.option:hover{border-color:var(--plum2);background:#fcf9fc}.option input{margin-top:5px;accent-color:var(--plum)}
+textarea,input[type=text]{width:100%;border:1px solid #d8d1dc;border-radius:11px;padding:11px 12px;font:inherit;background:#fff;color:var(--ink)}
+textarea{min-height:90px;resize:vertical}.btn{border:0;border-radius:999px;padding:11px 18px;background:var(--plum);color:white;font-weight:800;cursor:pointer;font:inherit}.btn:hover{filter:brightness(1.08)}.btn.secondary{background:#eee8ef;color:var(--ink)}.btn.teal{background:var(--teal)}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}.feedback{display:none;margin-top:12px;padding:11px 13px;border-radius:10px;font-weight:650}.feedback.good{display:block;background:var(--good);color:#20583d}.feedback.bad{display:block;background:var(--bad);color:#8b3528}
+.lock{opacity:.55}.mission.locked .mission-body{display:none}.mission.locked:after{content:"🔒 Completa la missió anterior per desbloquejar aquesta";display:block;color:var(--muted);font-weight:700;margin-top:15px}
+.badges{display:flex;flex-wrap:wrap;gap:9px;margin-top:14px}.badge{background:#f4edf4;border:1px solid #e8dce8;border-radius:12px;padding:9px 12px;font-size:.86rem;font-weight:750}.badge.off{filter:grayscale(1);opacity:.38}
+.final{border:2px solid var(--gold);background:linear-gradient(135deg,#fffdf7,#fff)}.code{font-size:2.5rem;letter-spacing:.25em;font-weight:950;color:var(--plum);background:#f7f0e2;border-radius:14px;text-align:center;padding:13px;margin:15px 0}
+.reflection label{display:block;font-weight:750;margin:15px 0 6px}.small{font-size:.88rem;color:var(--muted)}footer{text-align:center;color:var(--muted);padding:20px;font-size:.85rem}
+details{border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:10px 0}summary{font-weight:750;cursor:pointer}
+@media print{body{background:white;font-size:11pt}header{padding:20px;background:#fff!important;color:#202638;border-bottom:3px solid #713b67}.lead{color:#333}.wrap{max-width:none;padding:10px}.panel,.mission,.final,.reflection{box-shadow:none;break-inside:avoid;border:1px solid #bbb;padding:14px;margin:10px 0}.btn,.progressrow,.track,.actions,.no-print{display:none!important}.mission.locked:after{display:none}.mission.locked .mission-body{display:block}.feedback{display:block!important}.code{font-size:22pt}.question{break-inside:avoid}textarea{min-height:65px;border:1px solid #aaa}footer{display:none}a{color:inherit;text-decoration:none}}
+</style>
+</head>
+<body>
+<header><div class="hero">
+<div class="eyebrow">CFGS Promoció de la Igualtat de Gènere · PSD · UT2</div>
+<h1>Missió participació</h1>
+<p class="lead">Dissenya estratègies per transformar la participació social de les dones. No n'hi ha prou amb convidar-les a participar: cal identificar barreres, redistribuir el poder i construir espais on la seva veu tengui capacitat real de decisió.</p>
+<div class="meta"><span class="pill">Repte nivell expert</span><span class="pill">5 missions</span><span class="pill">Anàlisi · disseny · transferència</span><span class="pill">Treball individual</span></div>
+</div></header>
+<main class="wrap">
+<section class="panel">
+<h2>El cas: barri de sa Figuera</h2>
+<p>Al barri de sa Figuera, les reunions comunitàries tenen poca presència de dones. Les que hi assisteixen expliquen que els horaris coincideixen amb tasques de cura, que algunes intervencions són interrompudes i que les decisions importants sovint ja arriben tancades. Les dones joves demanen espais propis i segurs; les dones grans alerten de l'aïllament; algunes dones migrants diuen que els canals d'informació no són accessibles. L'ajuntament vol impulsar un projecte, però encara no ha definit com es prendran les decisions.</p>
+<p><strong>El teu encàrrec:</strong> com a futura professional de la promoció de la igualtat, has de construir una proposta participativa, feminista, interseccional i viable. Supera les missions per aconseguir el codi final.</p>
+<div class="progressrow"><span id="progressText">Progrés: 0 de 5 missions</span><span id="percent">0%</span></div><div class="track"><div class="bar" id="bar"></div></div>
+<div class="badges" id="badges"><span class="badge off">🔎 Detectiva de barreres</span><span class="badge off">🕸️ Arquitecta de xarxes</span><span class="badge off">🧭 Analista participativa</span><span class="badge off">🏙️ Cartògrafa feminista</span><span class="badge off">✊ Estratega de l'apoderament</span></div>
+</section>
+
+<section class="mission" id="m1"><div class="mission-head"><div class="num">01</div><div><div class="tag">Missió 1 · Diagnosticar</div><h2>Les barreres no són individuals</h2><p class="muted">Identifica què impedeix la participació i evita confondre una desigualtat estructural amb una manca d'interès personal.</p></div></div><div class="mission-body">
+<div class="case"><strong>Pista del cas:</strong> una dona no pot assistir a les reunions perquè no té amb qui deixar les criatures; una altra deixa de parlar perquè sovint la interrompen; una tercera no rep les convocatòries en un idioma que comprèn.</div>
+<div class="question"><p>1. Relaciona correctament cada situació amb el tipus de barrera predominant.</p><div class="options">
+<label class="option"><input type="radio" name="q11" value="a"> La manca de mesures de conciliació és una barrera institucional.</label>
+<label class="option"><input type="radio" name="q11" value="b"> La interrupció sistemàtica de les dones és només una barrera personal.</label>
+<label class="option"><input type="radio" name="q11" value="c"> La manca de temps per precarietat laboral és una barrera econòmica.</label>
+</div></div>
+<div class="question"><p>2. Quina estratègia permet detectar necessitats sentides i demandes que encara no són visibles?</p><div class="options">
+<label class="option"><input type="radio" name="q12" value="a"> Decidir des de l'ajuntament quines necessitats té el barri.</label>
+<label class="option"><input type="radio" name="q12" value="b"> Combinar grups focals, enquestes amb perspectiva de gènere i tallers en entorns segurs.</label>
+<label class="option"><input type="radio" name="q12" value="c"> Convocar només les dones que ja participen habitualment.</label>
+</div></div>
+<div class="question"><p>3. Per què és important una mirada interseccional en aquest diagnòstic?</p><div class="options">
+<label class="option"><input type="radio" name="q13" value="a"> Per tractar totes les dones com un grup homogeni.</label>
+<label class="option"><input type="radio" name="q13" value="b"> Per prioritzar únicament la barrera més fàcil de resoldre.</label>
+<label class="option"><input type="radio" name="q13" value="c"> Per considerar com s'entrecreuen edat, origen, situació laboral, formació i altres desigualtats.</label>
+</div></div>
+<button class="btn" onclick="check(1,['q11:a','q12:b','q13:c'])">Validar la missió</button><div class="feedback" id="f1"></div></div></section>
+
+<section class="mission locked" id="m2"><div class="mission-head"><div class="num">02</div><div><div class="tag">Missió 2 · Connectar</div><h2>Teixir una xarxa, no una jerarquia</h2><p class="muted">Mapeja agents, detecta interessos comuns i construeix compromisos compartits.</p></div></div><div class="mission-body">
+<div class="case"><strong>Nou repte:</strong> al barri hi ha una associació veïnal, un centre educatiu, una biblioteca, serveis socials, un club esportiu, una entitat feminista i una empresa local interessada en la responsabilitat social corporativa.</div>
+<div class="question"><p>1. Quin és el primer pas per crear una estructura de col·laboració rellevant?</p><div class="options">
+<label class="option"><input type="radio" name="q21" value="a"> Identificar interessos comuns i necessitats mitjançant entrevistes, qüestionaris o pluja d'idees.</label>
+<label class="option"><input type="radio" name="q21" value="b"> Assignar immediatament les tasques a cada entitat.</label>
+<label class="option"><input type="radio" name="q21" value="c"> Triar l'agent amb més poder perquè dirigeixi el projecte.</label>
+</div></div>
+<div class="question"><p>2. Quina estructura s'ajusta millor a una perspectiva feminista de treball en xarxa?</p><div class="options">
+<label class="option"><input type="radio" name="q22" value="a"> Jeràrquica: comandament centralitzat i comunicació unidireccional.</label>
+<label class="option"><input type="radio" name="q22" value="b"> Descentralitzada: el poder es reparteix entre uns quants nodes, però es manté la jerarquia.</label>
+<label class="option"><input type="radio" name="q22" value="c"> Col·laborativa: poder i presa de decisions compartits, horitzontalitat i autogestió.</label>
+</div></div>
+<div class="question"><p>3. Quin element fa sostenible l'acord entre agents?</p><div class="options">
+<label class="option"><input type="radio" name="q23" value="a"> Un acord genèric sense responsabilitats ni seguiment.</label>
+<label class="option"><input type="radio" name="q23" value="b"> Objectius compartits, rols clars, canals de comunicació, reunions de seguiment i avaluació.</label>
+<label class="option"><input type="radio" name="q23" value="c"> Deixar tota la coordinació en mans de la professional d'igualtat.</label>
+</div></div>
+<button class="btn" onclick="check(2,['q21:a','q22:c','q23:b'])">Validar la missió</button><div class="feedback" id="f2"></div></div></section>
+
+<section class="mission locked" id="m3"><div class="mission-head"><div class="num">03</div><div><div class="tag">Missió 3 · Investigar i co-crear</div><h2>Escoltar abans de proposar</h2><p class="muted">Aplica les fases de l'anàlisi participativa i diferencia metodologia, tècniques i avaluació.</p></div></div><div class="mission-body">
+<div class="question"><p>1. Quin ordre representa millor les fases de l'anàlisi participativa descrites al material?</p><div class="options">
+<label class="option"><input type="radio" name="q31" value="a"> Co-creació de solucions → identificació d'agents → recollida d'informació → anàlisi.</label>
+<label class="option"><input type="radio" name="q31" value="b"> Identificació d'agents → recollida d'informació qualitativa → anàlisi col·lectiva → co-creació de solucions.</label>
+<label class="option"><input type="radio" name="q31" value="c"> Enquesta → decisió tècnica → execució → comunicació dels resultats.</label>
+</div></div>
+<div class="question"><p>2. Quina opció és una tècnica de recollida d'informació qualitativa?</p><div class="options">
+<label class="option"><input type="radio" name="q32" value="a"> Entrevistes en profunditat amb líders comunitàries i responsables d'entitats.</label>
+<label class="option"><input type="radio" name="q32" value="b"> Una estructura col·laborativa horitzontal.</label>
+<label class="option"><input type="radio" name="q32" value="c"> Un indicador quantitatiu de participació.</label>
+</div></div>
+<div class="question"><p>3. Quin conjunt recull principis metodològics que apareixen al material?</p><div class="options">
+<label class="option"><input type="radio" name="q33" value="a"> Competitivitat, rapidesa i centralització.</label>
+<label class="option"><input type="radio" name="q33" value="b"> Inclusió, corresponsabilitat i igualtat en el pes de les veus.</label>
+<label class="option"><input type="radio" name="q33" value="c"> Neutralitat, uniformitat i delegació de decisions.</label>
+</div></div>
+<button class="btn" onclick="check(3,['q31:b','q32:a','q33:b'])">Validar la missió</button><div class="feedback" id="f3"></div></div></section>
+
+<section class="mission locked" id="m4"><div class="mission-head"><div class="num">04</div><div><div class="tag">Missió 4 · Llegir l'espai</div><h2>El carrer també és una qüestió de poder</h2><p class="muted">Analitza els usos de l'espai públic des d'una perspectiva feminista i interseccional.</p></div></div><div class="mission-body">
+<div class="case">Les dones joves expliquen que eviten una plaça a determinades hores; les dones grans diuen que hi falten bancs i zones de descans; algunes dones amb mobilitat reduïda no poden accedir-hi amb autonomia. El projecte proposa una activitat puntual a la plaça.</div>
+<div class="question"><p>1. Quina actuació respon millor a l'enfocament del material?</p><div class="options">
+<label class="option"><input type="radio" name="q41" value="a"> Fer una activitat lúdica i donar per resolta la manca de participació.</label>
+<label class="option"><input type="radio" name="q41" value="b"> Analitzar experiències, pors, usos, barreres d'accessibilitat i relacions de poder, incorporant les veus diverses.</label>
+<label class="option"><input type="radio" name="q41" value="c"> Consultar només les persones que utilitzen la plaça cada dia.</label>
+</div></div>
+<div class="question"><p>2. Quin hauria de ser un objectiu central de la creació d'espais de trobada públics?</p><div class="options">
+<label class="option"><input type="radio" name="q42" value="a"> Garantir la seguretat i construir estratègies de resistència i apoderament que transformin desigualtats.</label>
+<label class="option"><input type="radio" name="q42" value="b"> Evitar qualsevol conflicte sense qüestionar els usos existents.</label>
+<label class="option"><input type="radio" name="q42" value="c"> Fer que les dones s'adaptin als usos dominants de l'espai.</label>
+</div></div>
+<div class="question"><p>3. Per què el material proposa observar també els rols i comportaments dels homes?</p><div class="options">
+<label class="option"><input type="radio" name="q43" value="a"> Per atribuir-los individualment qualsevol problema detectat.</label>
+<label class="option"><input type="radio" name="q43" value="b"> Per excloure'ls de qualsevol procés comunitari.</label>
+<label class="option"><input type="radio" name="q43" value="c"> Per identificar possibles situacions de desigualtat o dominació i treballar també les masculinitats hegemòniques.</label>
+</div></div>
+<button class="btn" onclick="check(4,['q41:b','q42:a','q43:c'])">Validar la missió</button><div class="feedback" id="f4"></div></div></section>
+
+<section class="mission locked" id="m5"><div class="mission-head"><div class="num">05</div><div><div class="tag">Missió 5 · Transformar</div><h2>Participació real o decorativa?</h2><p class="muted">Interpreta l'escala de Roger Hart i defensa una estructura de poder coherent amb la participació feminista.</p></div></div><div class="mission-body">
+<div class="question"><p>1. En l'escala de Roger Hart que apareix al material, quins graons representen participació real?</p><div class="options">
+<label class="option"><input type="radio" name="q51" value="a"> Només els graons 1, 2 i 3.</label>
+<label class="option"><input type="radio" name="q51" value="b"> Els graons 4 a 8, amb graus creixents d'informació, consulta, iniciativa i decisió.</label>
+<label class="option"><input type="radio" name="q51" value="c"> Tots els graons representen el mateix nivell d'autonomia.</label>
+</div></div>
+<div class="question"><p>2. Una administració inicia el projecte, però les dones planifiquen conjuntament les accions i comparteixen les decisions. A quin graó correspon?</p><div class="options">
+<label class="option"><input type="radio" name="q52" value="a"> Graó 6: iniciativa d'altres agents, amb planificació compartida amb la població.</label>
+<label class="option"><input type="radio" name="q52" value="b"> Graó 2: participació com a decoració.</label>
+<label class="option"><input type="radio" name="q52" value="c"> Graó 4: població informada, però amb participació només assignada.</label>
+</div></div>
+<div class="question"><p>3. Quina proposta és més coherent amb les resistències feministes descrites al material?</p><div class="options">
+<label class="option"><input type="radio" name="q53" value="a"> Mantenir el poder vertical i convidar les dones a validar les decisions.</label>
+<label class="option"><input type="radio" name="q53" value="b"> Repartir tasques de cura, promoure lideratges compartits, estructures horitzontals i comunicació inclusiva.</label>
+<label class="option"><input type="radio" name="q53" value="c"> Mesurar l'èxit únicament pel nombre d'assistents.</label>
+</div></div>
+<button class="btn" onclick="check(5,['q51:b','q52:a','q53:b'])">Validar la missió</button><div class="feedback" id="f5"></div></div></section>
+
+<section class="final" id="final" style="display:none">
+<div class="tag">Missió completada</div><h2>Has desbloquejat el codi de la participació</h2>
+<p>Has superat les cinc missions. La clau final és una paraula i una xifra. Introdueix-les a Classroom com a prova que has arribat fins aquí.</p>
+<div class="code">XARXA · 4827</div>
+<p><strong>Prova per a Classroom:</strong> escriu <strong>XARXA 4827</strong> i afegeix una frase que expliqui per què una xarxa col·laborativa horitzontal és més coherent amb la participació feminista que una estructura jeràrquica.</p>
+</section>
+
+<section class="reflection" id="reflexio">
+<div class="tag">Repte de transferència · Evidència d'aprenentatge</div><h2>Dissenya una microestratègia per al barri</h2>
+<p>La validació de les missions comprova la comprensió. Ara demostra que saps transferir-la a una intervenció professional. Respon amb idees concretes i justificades.</p>
+<label for="need">1. Necessitat prioritària i barreres detectades</label><textarea id="need" placeholder="Quines necessitats sentides identificaries? Quines barreres culturals, econòmiques, personals o institucionals hi intervenen?"></textarea>
+<label for="agents">2. Agents de l'entorn i interessos que caldria connectar</label><textarea id="agents" placeholder="Qui hi hauria de participar? Què pot aportar i quin interès compartit es podria construir?"></textarea>
+<label for="method">3. Metodologia i tècniques participatives</label><textarea id="method" placeholder="Com recolliries informació, faries l'anàlisi col·lectiva i co-crearies solucions?"></textarea>
+<label for="power">4. Com garantiries que la participació fos real i no simbòlica?</label><textarea id="power" placeholder="Explica com repartiries el poder, les responsabilitats i la presa de decisions. Pots fer referència a l'escala de Roger Hart."></textarea>
+<label for="indicators">5. Avaluació: un indicador quantitatiu i un de qualitatiu</label><textarea id="indicators" placeholder="Què comptaries? Quins canvis percebuts o experiències recolliries?"></textarea>
+<div class="actions no-print"><button class="btn teal" onclick="window.print()">Descarrega / imprimeix en PDF</button><button class="btn secondary" onclick="clearAnswers()">Esborra les respostes</button></div>
+<p class="small">Consell: per obtenir el PDF, prem el botó i selecciona «Desa com a PDF» a la finestra d'impressió. Les teves respostes s'inclouran al document.</p>
+</section>
+<section class="panel">
+<h2>Recordatori conceptual</h2>
+<details><summary>Barreres i necessitats</summary><p>El material diferencia barreres culturals, econòmiques, personals i institucionals. Proposa grups focals, enquestes amb perspectiva de gènere i tallers participatius, i recorda considerar les necessitats de dones migrants, dones grans i joves.</p></details>
+<details><summary>Treball en xarxa</summary><p>Identificar interessos comuns; mapar agents i informants clau; establir acords i compromisos; garantir espais regulars de diàleg i seguiment. Les estructures col·laboratives comparteixen poder i decisions de manera horitzontal.</p></details>
+<details><summary>Metodologia participativa</summary><p>Identificació d'agents, recollida qualitativa, anàlisi col·lectiva i co-creació de solucions. Principis destacats: inclusió, corresponsabilitat i igualtat en el pes de les veus.</p></details>
+<details><summary>Espai públic i perspectiva feminista</summary><p>Cal conèixer experiències, pors i usos; analitzar relacions de poder; observar estratègies de resistència i apoderament; incorporar una perspectiva interseccional i treballar també les masculinitats hegemòniques.</p></details>
+<details><summary>Roger Hart i participació</summary><p>Els primers graons (1–3) descriuen formes de no-participació: manipulació, decoració i participació simbòlica. Els graons 4–8 avancen cap a informació, consulta, planificació compartida, iniciativa i decisió de la població.</p></details>
+</section>
+</main><footer>PSD · UT2 · Disseny d'estratègies per promoure la participació social de les dones en l'àmbit públic</footer>
+<script>
+const completed=new Set();
+const names=['Detectiva de barreres','Arquitecta de xarxes','Analista participativa','Cartògrafa feminista','Estratega de l’apoderament'];
+function check(n,answers){
+ const box=document.getElementById('f'+n);let missing=[],wrong=[];
+ answers.forEach(a=>{let [q,v]=a.split(':');let chosen=document.querySelector('input[name="'+q+'"]:checked');if(!chosen)missing.push(q);else if(chosen.value!==v)wrong.push(q)});
+ if(missing.length||wrong.length){box.className='feedback bad';box.textContent=missing.length?'Encara hi ha preguntes sense respondre. Revisa-les abans de validar.':'Encara no és correcte. Revisa les idees clau del material i torna-ho a provar.';return}
+ completed.add(n);box.className='feedback good';box.textContent='Missió superada! Has demostrat que saps aplicar els conceptes del material. La missió següent ja està desbloquejada.';
+ const next=document.getElementById('m'+(n+1));if(next){next.classList.remove('locked')}
+ document.querySelectorAll('#badges .badge')[n-1].classList.remove('off');
+ const count=completed.size;document.getElementById('progressText').textContent='Progrés: '+count+' de 5 missions';document.getElementById('percent').textContent=(count*20)+'%';document.getElementById('bar').style.width=(count*20)+'%';
+ if(count===5){document.getElementById('final').style.display='block';document.getElementById('final').scrollIntoView({behavior:'smooth',block:'center'})}
+}
+function clearAnswers(){if(confirm('Vols esborrar les respostes escrites?'))document.querySelectorAll('textarea').forEach(t=>t.value='')}
+</script>
+</body></html>
